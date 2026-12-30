@@ -88,9 +88,14 @@ class ProfileTests(unittest.TestCase):
                 self.assertEqual(p.render(profile, org, [], lang, read), TEXT)
                 text = p.render(profile, org, [row("new-paper", org)], lang, read)
                 art = f"https://raw.githubusercontent.com/{org}/.github/main/profile/art/new-{lang}"
+                limit = 979 if lang == "en" else 749
                 self.assertEqual(text.split("<picture>")[1].split("</picture>")[0].splitlines()[1:], [
-                    f'  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{art}-m.svg#night">',
-                    f'  <source media="(max-width: 600px)" srcset="{art}-m.svg">',
+                    f'  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="{art}-xs.svg#night">',
+                    f'  <source media="(max-width: 368px)" srcset="{art}-xs.svg">',
+                    f'  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="{art}-m.svg#night">',
+                    f'  <source media="(max-width: 512px)" srcset="{art}-m.svg">',
+                    f'  <source media="(max-width: {limit}px) and (prefers-color-scheme: dark)" srcset="{art}-tab.svg#night">',
+                    f'  <source media="(max-width: {limit}px)" srcset="{art}-tab.svg">',
                     f'  <source media="(prefers-color-scheme: dark)" srcset="{art}.svg#night">',
                     f'  <img width="100%" src="{art}.svg" alt="{title}">',
                 ])

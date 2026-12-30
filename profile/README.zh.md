@@ -8,8 +8,12 @@
 <!-- projects:auto:end -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh.svg" alt="光与阴影">
 </picture>
@@ -18,8 +22,12 @@
 <a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry" title="Kerr 黑洞的阴影面积"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf" title="Kerr 黑洞的阴影面积 · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean" title="Kerr 黑洞的阴影面积 · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh.svg" alt="稳定轨道">
 </picture>

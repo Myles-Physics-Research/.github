@@ -8,8 +8,12 @@ I study light and matter near black holes using general relativity. Which light 
 <!-- projects:auto:end -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-en.svg" alt="Light and shadow">
 </picture>
@@ -18,8 +22,12 @@ How large can a rotating black hole’s shadow be?<br>
 <a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry" title="The area of a Kerr black hole’s shadow"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf" title="The area of a Kerr black hole’s shadow · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean" title="The area of a Kerr black hole’s shadow · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-m.svg#night">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-m.svg">
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-tab.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en.svg" alt="Stable orbits">
 </picture>

@@ -222,6 +222,25 @@ def entry(org, project, lang, read):
     return f"{label(project, lang, chinese_readme if lang == 'zh' else text)}<br>\n{icons}"
 
 
+def section_heading(art, lang, title):
+    # GitHub reserves different space for the organization sidebar and file viewer.
+    sizes = [(368, "xs"), (512, "m"), (979 if lang == "en" else 749, "tab")]
+    lines = ["<picture>"]
+    for width, suffix in sizes:
+        media = f"(max-width: {width}px)"
+        image = f"{art}-{suffix}.svg"
+        lines += [
+            f'  <source media="{media} and (prefers-color-scheme: dark)" srcset="{image}#night">',
+            f'  <source media="{media}" srcset="{image}">',
+        ]
+    lines += [
+        f'  <source media="(prefers-color-scheme: dark)" srcset="{art}.svg#night">',
+        f'  <img width="100%" src="{art}.svg" alt="{title}">',
+        "</picture>",
+    ]
+    return "\n".join(lines)
+
+
 def render(profile, org, projects, lang, read):
     visible = [project for project in projects if project["name"].lower() not in profile.covered]
     if not visible:
@@ -244,14 +263,7 @@ def render(profile, org, projects, lang, read):
         parts.append(f"<details>\n<summary>{summary}</summary>\n\n{items}\n\n</details>")
     title = "新增项目" if lang == "zh" else "New projects"
     art = f"https://raw.githubusercontent.com/{org}/.github/main/profile/art/new-{lang}"
-    heading = (
-        '<picture>\n'
-        f'  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{art}-m.svg#night">\n'
-        f'  <source media="(max-width: 600px)" srcset="{art}-m.svg">\n'
-        f'  <source media="(prefers-color-scheme: dark)" srcset="{art}.svg#night">\n'
-        f'  <img width="100%" src="{art}.svg" alt="{title}">\n'
-        '</picture>'
-    )
+    heading = section_heading(art, lang, title)
     body = "\n\n".join(["\n" + heading, *parts]) + "\n\n"
     return profile.before + body.replace("\n", profile.newline) + profile.after
 
