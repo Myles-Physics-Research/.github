@@ -26,21 +26,26 @@ def _dictionary(field):
     alternatives = []
     for word in sorted(owners, key=lambda x: (-len(x), x)):
         start = r"(?<![a-z0-9])" if word[0].isascii() else ""
+        if word == "数论":
+            # Do not join the final character of 多数 or 少数 to 论证 or 论文.
+            start = r"(?<![多少])"
         end = r"(?![a-z0-9])" if word[-1].isascii() else ""
         alternatives.append(start + re.escape(word) + end)
     return re.compile("|".join(alternatives) or r"(?!)"), owners
 
 
-def _clean(text):
+def clean_evidence(text):
     if not isinstance(text, str) or not text:
         return ""
     # URLs, badges and cross-references do not describe this repository.
-    return re.sub(r"https?://\S+|www\.\S+|!?\[[^\]\n]*\](?:\([^\n)]*\)|\[[^\]\n]*\])?"
+    return re.sub(r"<a\b[^>]*>.*?(?:</a>|\Z)|<!--.*?(?:-->|\Z)"
+                  r"|(?:(?:(?:https?|ftp):)?//|www\.|\b(?:[\w-]+\.)+[a-z]{2,}[/?#])\S+"
+                  r"|!?\[[^\]\n]*\](?:\([^\n)]*\)|\[[^\]\n]*\])?"
                   r"|<[^>\n]*>|`[^`\n]*`", " / ", text[:8192], flags=re.I).strip(" /")
 
 
 def _hits(field, text):
-    text = _clean(text)
+    text = clean_evidence(text)
     if not text:
         return ()
     pattern, owners = _dictionary(field)
@@ -98,11 +103,16 @@ def _front(text):
 
 def readme_title(text):
     """Opening Markdown title without examples, instructions, links or code."""
-    return _clean(_front(text)[0])
+    return clean_evidence(_front(text)[0])
 
 
 def classify(field, repo, en="", zh="") -> tuple[str, ...]:
     """Return up to two allowlisted keys. Ties without a clear primary stay unclassified."""
+    return known_topics(field, repo, en, zh) or ()
+
+
+def known_topics(field, repo, en="", zh=""):
+    """Use None for unseen subjects and () for conflicting or invalid evidence."""
     if field not in TOPICS or not isinstance(repo, dict):
         return ()
     name = _hits(field, repo.get("name"))
@@ -111,14 +121,14 @@ def classify(field, repo, en="", zh="") -> tuple[str, ...]:
         topics = ()
     topics = {tag.casefold() for tag in topics if isinstance(tag, str)}
     tags = {key for tag in topics for key in _hits(field, tag)}
-    summary = _clean(repo.get("description"))
+    summary = clean_evidence(repo.get("description"))
     description = set(_hits(field, summary))
     titles, prose = set(), set()
     for readme in (en, zh):
         heading, intro = _front(readme)
-        if _normal(_clean(heading)) != _normal(summary):
+        if _normal(clean_evidence(heading)) != _normal(summary):
             titles.update(_hits(field, heading))
-        if _normal(_clean(intro)) != _normal(summary):
+        if _normal(clean_evidence(intro)) != _normal(summary):
             prose.update(_hits(field, intro))
 
     # Generic keys such as "training" alone are too broad to make a positive match.
@@ -131,6 +141,8 @@ def classify(field, repo, en="", zh="") -> tuple[str, ...]:
     # A translation, a repeated word or a list of aliases is still just one signal.
     candidates = set(name) | tags | description
     if not candidates:
+        if not titles:
+            return None
         return tuple(titles) if len(titles) == 1 else ()
 
     def rank(key):

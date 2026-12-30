@@ -42,7 +42,20 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B .github/scripts/projects.py
+      - name: Audit the public directory when the 28-day review is due
+        id: inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          if python3 -B .github/scripts/inventory.py; then
+            echo 'checked=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Inventory incomplete. The next sync will retry it."
+          fi
       - name: Publish changes to this profile only
+        env:
+          CHECKED: ${{ steps.inventory.outputs.checked }}
         shell: bash
         run: |
           set -euo pipefail
@@ -51,6 +64,10 @@ jobs:
           # Never stage an entire directory, manual artwork or a removed SVG.
           [[ ! -L profile && ! -L profile/art && ! -L profile/art/auto ]] || exit 1
           files=(profile/README.md profile/README.zh.md)
+          message='Update public project links'
+          if [[ $CHECKED == true && -f .github/project-inventory.json ]]; then
+            files+=(.github/project-inventory.json)
+          fi
           generated='^profile/art/auto/[a-z][a-z0-9-]{0,45}-(en|zh)(-xs|-m|-tab)?\.svg$'
           for file in profile/art/auto/*.svg; do
             [[ $file =~ $generated ]] || continue
@@ -66,8 +83,11 @@ jobs:
             # Only status 1 indicates a real diff. Abort on a Git error.
             [[ $? == 1 ]] || exit 1
           fi
+          if git diff --cached --quiet -- profile/; then
+            message='Verify bilingual directory coverage and illustrations'
+          fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit --only -m 'Update public project links' -- "${files[@]}"
+              commit --only -m "$message" -- "${files[@]}"
           # Do not overwrite a simultaneous edit to main.
           git push origin HEAD:refs/heads/main

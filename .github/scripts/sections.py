@@ -4,7 +4,7 @@ from collections import Counter
 from dataclasses import dataclass
 import re
 
-from classify import classify, readme_title
+from classify import clean_evidence, known_topics, readme_title
 from vocabulary import EXISTING, TOPICS
 
 MIN_SERIES = 3
@@ -56,23 +56,29 @@ proof proofs formal formalization verification math mathematics mathematical
 physics physical for and with the from using new old short long first
 """.split())
 PHRASE = re.compile(r'[a-z]{3,}(?:-[a-z]{3,}){1,2}')
+TEMPLATE = re.compile(
+    r'\b(?:templates?|boilerplate|placeholder|starter kit|hello world|coming soon|'
+    r'under construction|quick start|getting started|work in progress)\b'
+    r'|仓库模板|项目模板|使用说明|快速开始|待完善', re.I)
 
 
-def emerging_terms(row, intro):
+def emerging_terms(row, intro, zh=''):
     """Require an explicit compound topic or prefix plus a matching title or description."""
     name = row['name'].lower().replace('_', '-')
     prefix = '-'.join(name.split('-')[:2])
     tags = {t for t in (row.get('topics') or []) if isinstance(t, str)}
-    title = readme_title(intro)
-    evidence = ' '.join((title, row.get('description') or '')).lower()
-    evidence = ' ' + re.sub('[^a-z]+', ' ', evidence) + ' '
+    sources = (readme_title(intro), readme_title(zh), clean_evidence(row.get('description')))
+    # A separator in a URL or a boundary between sources cannot join two words.
+    sources = [re.sub(r'[ \t_\-‐‑–—]+', ' ', text.lower()) for text in sources]
+    evidence = [text for text in sources if text and not TEMPLATE.search(text)]
     for term in sorted(tags | {prefix}):
         if not PHRASE.fullmatch(term) or len(term) > 21:
             continue
         words = term.split('-')
         if len(set(words)) < len(words) or GENERAL.intersection(words):
             continue
-        if ' ' + ' '.join(words) + ' ' in evidence:
+        phrase = re.compile(r'(?<![a-z0-9])' + ' '.join(words) + r'(?![a-z0-9])')
+        if any(phrase.search(text) for text in evidence):
             yield term
 
 
@@ -87,11 +93,11 @@ def plan(field, projects, intros):
     for row in projects:
         name = row['name']
         en, zh = intros[name]
-        keys = classify(field, row, en, zh)
-        if keys:
-            routes[name] = Route(*keys[:2])
+        keys = known_topics(field, row, en, zh)
+        if keys is not None:
+            routes[name] = Route(*keys) if keys else Route('')
         else:
-            unknown[name] = [term for term in emerging_terms(row, en)
+            unknown[name] = [term for term in emerging_terms(row, en, zh)
                              if term not in TOPICS[field] and term != SERIES]
     counts = Counter(term for terms in unknown.values() for term in terms)
     for name, terms in unknown.items():
