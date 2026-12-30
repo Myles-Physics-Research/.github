@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/header.svg" width="100%" alt="Myles Physics Research">
 
-<p align="center"><a href="https://github.com/Myles-Li">Myles Li</a> 的个人物理项目 · <a href="https://github.com/Myles-Physics-Research/.github/blob/main/profile/README.md">English</a></p>
+<p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md">Myles Li</a> 的个人物理项目 · <a href="https://github.com/Myles-Physics-Research">English</a></p>
 
 ## 广义相对论
 
