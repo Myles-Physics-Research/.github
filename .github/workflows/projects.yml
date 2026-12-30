@@ -1,0 +1,53 @@
+name: Sync public projects
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/README.md'
+      - 'profile/README.zh.md'
+      - '.github/workflows/projects.yml'
+      - '.github/scripts/projects.py'
+      - '.github/scripts/test_projects.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-projects
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.repository == 'Myles-AI-Research/.github' ||
+       github.repository == 'Myles-Math-Research/.github' ||
+       github.repository == 'Myles-Physics-Research/.github')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+      - name: Test project indexing
+        run: python3 -B .github/scripts/test_projects.py
+      - name: Refresh both profile languages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/projects.py
+      - name: Publish changes to this profile only
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(profile/README.md profile/README.zh.md)
+          git add -- "${files[@]}"
+          if git diff --cached --quiet -- "${files[@]}"; then exit 0; fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit --only -m 'Update public project links' -- "${files[@]}"
+          # Do not overwrite a simultaneous edit to main.
+          git push origin HEAD:refs/heads/main

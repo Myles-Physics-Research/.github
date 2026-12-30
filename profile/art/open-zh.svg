@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="34" viewBox="0 0 67 34" role="img" aria-label="项目"><title>项目</title>
+<style>
+svg{color:#152a43}.b{color:#185995}.a{color:#a34b0b}.c{color:#3e6d94}
+.core{fill:currentColor}
+@media(prefers-color-scheme:dark){.core{fill:#fff}}
+#night:target .core{fill:#fff}#day:target .core{fill:currentColor}
+@media(prefers-color-scheme:light){.s{stroke-width:1.55px}}
+@media(prefers-color-scheme:dark){svg{color:#e7f1ff}.b{color:#8fc7ff}.a{color:#ffc48d}.c{color:#b2ceee}}
+#night:target{color:#e7f1ff}#night:target .b{color:#8fc7ff}#night:target .a{color:#ffc48d}#night:target .c{color:#b2ceee}
+#day:target{color:#152a43}#day:target .b{color:#2564aa}#day:target .a{color:#b3550f}#day:target .c{color:#4b79a0}
+</style>
+<defs>
+<linearGradient id="s"><stop stop-color="#548ccc" stop-opacity="0"/><stop offset=".28" stop-color="#5689cd"/><stop offset=".57" stop-color="#a0bde3"/><stop offset=".78" stop-color="#e99e60"/><stop offset="1" stop-color="#d07833" stop-opacity="0"/></linearGradient>
+<radialGradient id="blue"><stop stop-color="#d7f2ff"/><stop offset=".13" stop-color="#6aadff" stop-opacity=".9"/><stop offset=".4" stop-color="#4c96ff" stop-opacity=".36"/><stop offset="1" stop-color="#3877eb" stop-opacity="0"/></radialGradient>
+<radialGradient id="gold"><stop stop-color="#fff6e6"/><stop offset=".12" stop-color="#ffc782" stop-opacity=".97"/><stop offset=".34" stop-color="#e78a43" stop-opacity=".51"/><stop offset="1" stop-color="#e07a49" stop-opacity="0"/></radialGradient>
+</defs><g id="day"><g id="night"><g transform="translate(0 2)"><path class="b" d="M3 11L10 7L17 11V19L10 23L3 19Z M3 11L10 15L17 11 M10 15V23" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-width="1.5"/><path fill="currentColor" d="M29.88 11.7H32.5L32.89 9.93H29.55V8.94H38.09V9.93H34.12L33.66 11.7H37.38V19.1H36.28V12.69H30.98V19.1H29.88ZM24.1 18.64Q25.26 18.39 26.24 18.15V10.63H24.3V9.61H29.15V10.63H27.34V17.88Q28.52 17.59 29.35 17.37Q29.38 18.1 29.45 18.49Q26.05 19.34 24.41 19.79ZM33.08 13.62H34.18V15.81Q34.18 17.28 33.78 18.4Q36.26 19.73 38.22 21.05L37.48 22.05Q35.53 20.6 33.35 19.34Q33.25 19.49 33.15 19.63Q32 21.2 29.11 22.24Q28.83 21.8 28.4 21.28Q31.18 20.34 32.24 18.94Q33.08 17.86 33.08 15.77ZM40.69 8.79H50.94V21.9H49.74V20.84H41.89V21.9H40.69ZM41.89 17.11V19.79H49.74V17.11ZM41.89 13.47V16.12H49.74V13.47ZM41.89 9.83V12.48H49.74V9.83Z"/></g></g></g></svg>

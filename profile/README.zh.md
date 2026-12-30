@@ -1,13 +1,32 @@
 <img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/header.svg" width="100%" alt="Myles Physics Research">
 
-<p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md">Myles Li</a> 的个人物理项目 · <a href="https://github.com/Myles-Physics-Research">English</a></p>
+<p align="center"><a href="https://github.com/Myles-Li/Myles-Li/blob/main/README.zh.md" title="Myles Li"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/by-zh.svg" height="34" alt="Myles Li 的个人研究"></a><a href="https://github.com/Myles-Physics-Research" title="English"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/switch-zh.svg" height="34" alt="English"></a></p>
 
-## 广义相对论
+我用广义相对论研究黑洞附近的光和物质。哪些光线能到达远方？一个物体离黑洞多近，还能稳定地绕着它转？
 
-- 旋转黑洞的阴影有多大？<br>
-  [kerr-shadow-geometry](https://github.com/Myles-Physics-Research/kerr-shadow-geometry) · [PDF](https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean)
+<!-- projects:auto:start -->
+<!-- projects:auto:end -->
 
-- 周围物质的压力怎样限制最内稳定圆轨道的半径？<br>
-  [isco-pressure-bounds](https://github.com/Myles-Physics-Research/isco-pressure-bounds) · [PDF](https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/manuscript/paper.pdf) · [Lean](https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/proof/Boundary.lean)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/light-zh.svg" alt="光与阴影">
+</picture>
 
-<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?lang=zh#projects">查看全部项目</a></p>
+旋转黑洞的阴影面积能有多大？<br>
+<a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry" title="Kerr 黑洞的阴影面积"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf" title="Kerr 黑洞的阴影面积 · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean" title="Kerr 黑洞的阴影面积 · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-m.svg#night">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-m.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh.svg" alt="稳定轨道">
+</picture>
+
+对于静态球对称黑洞，周围物质的压力怎样限制最内稳定圆轨道的半径？<br>
+<a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds" title="物质压力与最内稳定圆轨道"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/manuscript/paper.pdf" title="物质压力与最内稳定圆轨道 · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/proof/Boundary.lean" title="物质压力与最内稳定圆轨道 · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+> 我和 AI 助手一起做这些项目。Lean 链接指向证明文件，各项目的说明里写明了哪些结论经过核验。
+
+<p align="center"><a href="https://myles-li.github.io/Myles-Li/atlas.html?lang=zh#projects" title="打开项目星图"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/atlas-zh.svg" height="34" alt="打开项目星图"></a></p>
