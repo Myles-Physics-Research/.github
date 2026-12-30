@@ -21,6 +21,9 @@ I study light and matter near black holes using general relativity. Which light 
 How large can a rotating black hole’s shadow be?<br>
 <a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry" title="The area of a Kerr black hole’s shadow"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf" title="The area of a Kerr black hole’s shadow · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean" title="The area of a Kerr black hole’s shadow · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<!-- projects:auto:light:start -->
+<!-- projects:auto:light:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-en-xs.svg">
@@ -34,6 +37,12 @@ How large can a rotating black hole’s shadow be?<br>
 
 How does the pressure of matter around a static, spherical black hole limit the radius of the innermost stable circular orbit?<br>
 <a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds" title="Pressure and the innermost stable circular orbit"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/manuscript/paper.pdf" title="Pressure and the innermost stable circular orbit · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/proof/Boundary.lean" title="Pressure and the innermost stable circular orbit · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<!-- projects:auto:orbits:start -->
+<!-- projects:auto:orbits:end -->
+
+<!-- projects:auto:series:start -->
+<!-- projects:auto:series:end -->
 
 > I work on these projects with AI assistants. Each Lean link opens a proof file. The project notes explain which results Lean has checked.
 

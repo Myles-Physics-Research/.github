@@ -3,6 +3,11 @@
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from functools import cache
+from collections import Counter, defaultdict
+from html import escape
+from xml.etree.ElementTree import ParseError
+import plates
+import sections
 import json
 import os
 import re
@@ -115,6 +120,7 @@ class Profile:
     after: str
     newline: str
     covered: set
+    zones: tuple
 
 
 def parse(text, org):
@@ -122,12 +128,15 @@ def parse(text, org):
     if text.count(START) != 1 or text.count(END) != 1 or not match:
         raise ValueError("Expected one pair of standalone project markers")
     before, after = text[:match.end(1)], text[match.end() - len(END):]
+    field = org.split('-')[1]
+    zones = tuple(sections.slots(text, field))
+    after = sections.fill(after, {})
     names = set()
     for link in links(before + after):
         match_url = re.match(r"https?://github\.com/([\w.-]+)/([\w.-]+)(?:[/?#]|$)", link, re.I | re.ASCII)
         if match_url and match_url[1].lower() == org.lower():
             names.add(match_url[2].lower().removesuffix(".git"))
-    return Profile(before, after, match[1], names)
+    return Profile(before, after, match[1], names, zones)
 
 
 def raw_file(url, method):
@@ -241,16 +250,44 @@ def section_heading(art, lang, title):
     return "\n".join(lines)
 
 
-def render(profile, org, projects, lang, read):
-    visible = [project for project in projects if project["name"].lower() not in profile.covered]
-    if not visible:
-        return profile.before + profile.after
-    # Preserve creation order even when public files arrive out of order.
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        rows = list(pool.map(lambda project: entry(org, project, lang, read), visible))
-    parts = rows[:3]
+def introductions(org, row, read):
+    branch = row.get("default_branch") or ""
+    if not re.fullmatch(r"[a-zA-Z0-9_.-]+", branch) or branch in {".", ".."}:
+        return "", ""
+    base = f"https://raw.githubusercontent.com/{org}/{row['name']}/{branch}/README"
+    return tuple((read(base + suffix, "GET") or "")[:8192] for suffix in (".md", ".zh.md"))
+
+
+def arrange(field, profiles, routes):
+    """A single plan for both languages. Reserve bespoke chapters for real series."""
+    assets, series = {}, []
+    counts, used = Counter(), Counter()
+    zones = set.intersection(*(set(p.zones) for p in profiles))
+    if sections.SERIES in zones:
+        # Newest repositories arrive first. Allocate in the order in which
+        # each area reached its third project, so later additions do not
+        # displace an established drawing. No dates of pushes enter this plan.
+        for route in reversed(routes.values()):
+            key = route.primary
+            counts[key] += 1
+            if not key or key in sections.EXISTING[field] or counts[key] != sections.MIN_SERIES:
+                continue
+            try:
+                number, bundle = plates.render(field, key, used)
+            except (KeyError, ValueError, TypeError, OSError, ArithmeticError,
+                    IndexError, ParseError, ImportError) as exc:
+                print(f"Using the shared heading for {key} ({type(exc).__name__}).")
+                continue
+            assets.update(bundle)
+            used[number] += 1
+            series.append((number, key))
+    return sorted(key for _, key in series), assets
+
+
+def block(pairs, lang, limit):
+    parts = [line for _, line in pairs[:limit]]
     earlier = {}
-    for project, line in zip(visible[3:], rows[3:]):
+    for project, line in pairs[limit:]:
         year = project["created_at"][:4]
         if not re.fullmatch(r"[0-9]{4}", year):
             raise ValueError("Unexpected repository creation date")
@@ -261,11 +298,71 @@ def render(profile, org, projects, lang, read):
                    else f"{year} · {count} project" + ("s" if count != 1 else ""))
         items = "\n\n".join(group)
         parts.append(f"<details>\n<summary>{summary}</summary>\n\n{items}\n\n</details>")
-    title = "新增项目" if lang == "zh" else "New projects"
-    art = f"https://raw.githubusercontent.com/{org}/.github/main/profile/art/new-{lang}"
-    heading = section_heading(art, lang, title)
-    body = "\n\n".join(["\n" + heading, *parts]) + "\n\n"
-    return profile.before + body.replace("\n", profile.newline) + profile.after
+    return "\n\n".join(parts)
+
+
+def render(profile, org, projects, lang, read, routes=None, series=()):
+    visible = [project for project in projects if project["name"].lower() not in profile.covered]
+    if not visible:
+        return profile.before + profile.after
+    field = org.split('-')[1]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        rows = list(pool.map(lambda project: entry(org, project, lang, read), visible))
+    groups = defaultdict(list)
+    for project, line in zip(visible, rows):
+        route = (routes or {}).get(project["name"], sections.Route(''))
+        primary = route.primary
+        destination = primary if primary in profile.zones or primary in series else ''
+        labels = [key for key in (primary, route.secondary) if key and key != destination]
+        if labels:
+            tags = ' · '.join(escape(sections.title(field, key, lang)) for key in labels)
+            line = line.replace("<br>", f" <em>· {tags}</em><br>", 1)
+        groups[destination].append((project, line))
+
+    art = f"https://raw.githubusercontent.com/{org}/.github/main/profile/art/"
+    zh = lang == 'zh'
+    body = ""
+    if groups[""]:
+        title = "新增项目" if zh else "New projects"
+        heading = section_heading(art + "new-" + lang, lang, title)
+        body = "\n" + heading + "\n\n" + block(groups[""], lang, 3) + "\n\n"
+
+    named = {key: block(groups[key], lang, 2)
+             for key in profile.zones if key != sections.SERIES and groups[key]}
+    chapters = []
+    for key in series:
+        if not groups[key]:
+            continue
+        title = escape(sections.title(field, key, lang))
+        heading = section_heading(art+f'auto/{key}-{lang}', lang, title)
+        chapters.append(heading + "\n\n" + block(groups[key], lang, 3))
+    if len(chapters) > 4:
+        size = len(chapters)-3
+        text = f"另有 {size} 个研究方向" if zh else f"{size} more research areas"
+        extra = "\n\n".join(chapters[3:])
+        chapters[3:] = [f"<details>\n<summary>{text}</summary>\n\n{extra}\n\n</details>"]
+    named[sections.SERIES] = "\n\n".join(chapters)
+    return (profile.before + body.replace("\n", profile.newline)
+            + sections.fill(profile.after, named))
+
+
+def asset_changes(folder, assets):
+    if not assets:
+        return {}
+    art = folder / 'art'
+    output = art / 'auto'
+    if art.is_symlink() or output.is_symlink():
+        raise ValueError("Expected ordinary directories for generated art")
+    changes = {}
+    for name, svg in assets.items():
+        if not re.fullmatch(r'[a-z][a-z0-9-]{0,45}-(?:en|zh)(?:-xs|-m|-tab)?\.svg', name):
+            raise ValueError("Unexpected illustration name")
+        path = output/name
+        if path.is_symlink():
+            raise ValueError("Unexpected illustration link")
+        if not path.exists() or path.read_bytes() != svg.encode("utf8"):
+            changes[path] = svg
+    return changes
 
 
 def sync(org, folder, get=get_json, read=raw_file):
@@ -280,14 +377,30 @@ def sync(org, folder, get=get_json, read=raw_file):
     known = set.intersection(*(item.covered for _, _, item in documents.values()))
     projects = public_projects(org, known, get)
     read = cache(read)
+    field = org.split('-')[1]
+    profiles = [item for _, _, item in documents.values()]
+    if profiles[0].zones != profiles[1].zones:
+        raise ValueError('Different sets of bilingual chapters')
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        docs = pool.map(lambda row: introductions(org, row, read), projects)
+        intros = {row['name']: text for row, text in zip(projects, docs)}
+    routes = sections.plan(field, projects, intros)
+    series, assets = arrange(field, profiles, routes)
+    images = asset_changes(folder, assets)
     changes = {}
     for path, (original, lang, item) in documents.items():
-        updated = render(item, org, projects, lang, read)
+        updated = render(item, org, projects, lang, read, routes, series)
+        check = parse(updated, org)
+        if check.covered != item.covered or check.zones != item.zones:
+            raise ValueError('Curated project links have changed')
         if updated != original:
             changes[path] = updated
+    for path, image in images.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(image.encode("utf8"))
     for path, body in changes.items():
         path.write_bytes(body.encode("utf-8"))
-    print(f"{org} - {len(projects)} additional projects, {len(changes)} profiles changed")
+    print(f"{org} - {len(projects)} additional projects, {len(series)} new sections, {len(images)} illustrations, {len(changes)} profiles changed")
 
 
 if __name__ == "__main__":

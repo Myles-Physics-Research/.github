@@ -21,6 +21,9 @@
 旋转黑洞的阴影面积能有多大？<br>
 <a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry" title="Kerr 黑洞的阴影面积"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf" title="Kerr 黑洞的阴影面积 · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean" title="Kerr 黑洞的阴影面积 · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
+<!-- projects:auto:light:start -->
+<!-- projects:auto:light:end -->
+
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-xs.svg#night">
   <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/orbits-zh-xs.svg">
@@ -34,6 +37,12 @@
 
 对于静态球对称黑洞，周围物质的压力怎样限制最内稳定圆轨道的半径？<br>
 <a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds" title="物质压力与最内稳定圆轨道"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/manuscript/paper.pdf" title="物质压力与最内稳定圆轨道 · PDF"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/proof/Boundary.lean" title="物质压力与最内稳定圆轨道 · Lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+<!-- projects:auto:orbits:start -->
+<!-- projects:auto:orbits:end -->
+
+<!-- projects:auto:series:start -->
+<!-- projects:auto:series:end -->
 
 > 我和 AI 助手一起做这些项目。Lean 链接指向证明文件，各项目的说明里写明了哪些结论经过核验。
 

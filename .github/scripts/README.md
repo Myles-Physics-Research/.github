@@ -1,19 +1,29 @@
-# Maintaining the research directory
+# How projects appear on this profile
 
-Publish a public, non-fork repository with content in this organization. Both profile languages will list it automatically under **New projects**. Give it a short public description or a clear first heading if you want a specific title. No edits to the profile, project manifest or GitHub Actions are needed for an ordinary addition.
+Publish a public, non-fork repository with content in this organization. A specific name, a short description or a clear README heading helps the directory place it. No registration, category choice, artwork or API key is required.
 
-[Sync public projects](https://github.com/Myles-Physics-Research/.github/actions/workflows/projects.yml) checks at 17 minutes past each hour. It runs once when the directory code or the profile Markdown changes. It reads the public repository list, orders new entries by creation time, shows the first three and folds older entries by year. A code push alone never moves a project to the front. Empty repositories, forks and the profile itself stay out.
+[Sync public projects](https://github.com/Myles-Physics-Research/.github/actions/workflows/projects.yml) is scheduled for minute 17 of every hour. You can also run it from Actions. GitHub may queue a run or cache a page. GitHub can [disable the schedule](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) after 60 days of inactivity in this profile repository. Select **Enable workflow** in Actions if needed.
 
-A short Chinese question or heading in `README.zh.md` can give the project a Chinese title. A unique relative link to a PDF or a Lean file in the relevant README produces a shortcut after the file is verified. If there are several candidates or none, the project link still works. The personal atlas also reads verified links on `main` the next time it rebuilds. GitHub may queue a run or cache a page.
+## Where to find a new project
 
-To feature a project permanently, put its GitHub repository link outside the `projects:auto` markers in both [English](../../profile/README.md) and [Chinese](../../profile/README.zh.md). The next run omits it from the automatic section. Preserve the markers even when the section is empty. Only text between the markers is regenerated. Keep hand-picked links in sync if a featured repository moves.
+- A clear match goes below the hand-picked entries in its section. The directory can add a second topic beside the title. Each repository appears once per language.
+- A new area starts under **New projects**. At three matching public repositories it can get a separate heading. For an unfamiliar subject, three repositories must share a distinctive compound topic or name prefix, also present in each title or description. Ambiguous matches stay under **New projects**.
+- Sections show recent additions first by creation date and fold older entries by year. Pushing another commit does not move a repository up. If a new area drops below three members, its remaining projects return to **New projects**.
 
-To check this locally from the profile repository, run `python3 -B .github/scripts/test_projects.py`. These tests use fixtures. Only the workflow updates the public profiles. After 60 days of inactivity in this profile repository, GitHub can [disable the schedule](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows). If needed, select **Enable workflow** in Actions.
+A short question or heading in `README.zh.md` can give the entry a Chinese title. An unambiguous relative PDF or Lean link in the relevant README becomes a shortcut after the file is verified. The personal atlas can also use these links on `main`.
+
+## Art and curation
+
+`vocabulary.py` defines the bilingual headings. `plates.py` draws a small static SVG for each language and width, checking the approved drawing and the space available for lettering. An unfamiliar topic keeps its English label in both languages and uses a neutral illustration. A rejected drawing leaves all projects accessible under the shared heading. Only generated illustrations go in `profile/art/auto/`.
+
+To feature an entry permanently, link its repository outside the `projects:auto` markers in both [English](../../profile/README.md) and [Chinese](../../profile/README.zh.md). Preserve the paired markers. Only text inside them is regenerated. Check the profiles offline using `python3 -B -m unittest discover -s .github/scripts -p 'test_*.py'`.
 
 ## 新项目如何收录
 
-在这个组织里发布有内容的公开非派生仓库即可。中英文主页会在「新增项目」中收录它，按仓库创建时间展示前三项，其余按年份折叠。更新代码不改变这个顺序。
+在本组织发布有内容的公开、非派生仓库即可。目录会参考仓库名、主题标签、简介和中英文 README 的开头。标题清楚就好，不需要填表或做图。中英文共用一份分组结果，项目只在主栏目出现一次。
 
-仓库简介或 README 一级标题可用作显示名。中文页也会尝试读取 `README.zh.md` 开头明确写出的问题。若相应 README 有唯一且可访问的同仓相对链接，就会配上 PDF 和 Lean 入口。没有这些材料也可以正常出现。
+已有方向的新项目接在精选条目后面。新方向先放在「新增项目」，同一方向满三个仓库后再单独成栏。词表之外的方向要有共同的英文复合标签或仓库名前缀，还要在各自的标题或简介中得到印证。系统沿用这个英文名称，配一幅抽象图。分类不明确、标题太长或图稿校验未通过时，项目仍留在「新增项目」。如果独立栏目的项目减少到三个以下，剩余项目也会回到这里。
 
-工作流每小时的第 17 分钟检查一次。需要提前检查时，可在本仓库的 Actions 中手动运行 **Sync public projects**。自动区以外的精选条目不会被覆盖。
+目录按仓库创建时间排序，较早的条目按年份折叠。工作流计划在每小时第 17 分钟检查一次，也可以在 Actions 中运行 **Sync public projects**。更新代码不改变这个顺序。
+
+中文标题可以来自 `README.zh.md` 开头的问题或标题。README 中的 PDF、Lean 相对链接在同类唯一且文件可访问时才会生成快捷入口。要长期保留手选条目，把仓库链接放在两份主页的自动标记区外即可。请保留所有成对的标记。

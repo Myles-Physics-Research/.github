@@ -10,8 +10,8 @@ on:
       - 'profile/README.md'
       - 'profile/README.zh.md'
       - '.github/workflows/projects.yml'
-      - '.github/scripts/projects.py'
-      - '.github/scripts/test_projects.py'
+      - '.github/scripts/**/*.py'
+      - '.github/scripts/edition.json'
 
 permissions:
   contents: write
@@ -33,8 +33,11 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           ref: main
-      - name: Test project indexing
-        run: python3 -B .github/scripts/test_projects.py
+      - name: Run all profile tests
+        run: python3 -B -m unittest discover -s .github/scripts -p 'test_*.py'
+      - name: Check every illustration after a change to the directory
+        if: github.event_name != 'schedule'
+        run: python3 -B .github/scripts/plates.py || echo "::warning::Unapproved headings will use the shared section."
       - name: Refresh both profile languages
         env:
           GH_TOKEN: ${{ github.token }}
@@ -43,9 +46,26 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          export LC_ALL=C
+          shopt -s nullglob
+          # Never stage an entire directory, manual artwork or a removed SVG.
+          [[ ! -L profile && ! -L profile/art && ! -L profile/art/auto ]] || exit 1
           files=(profile/README.md profile/README.zh.md)
+          generated='^profile/art/auto/[a-z][a-z0-9-]{0,45}-(en|zh)(-xs|-m|-tab)?\.svg$'
+          for file in profile/art/auto/*.svg; do
+            [[ $file =~ $generated ]] || continue
+            files+=("$file")
+          done
+          for file in "${files[@]}"; do
+            [[ -f $file && ! -L $file ]] || { echo "Expected a regular file: $file" >&2; exit 1; }
+          done
           git add -- "${files[@]}"
-          if git diff --cached --quiet -- "${files[@]}"; then exit 0; fi
+          if git diff --cached --quiet -- "${files[@]}"; then
+            exit 0
+          else
+            # Only status 1 indicates a real diff. Abort on a Git error.
+            [[ $? == 1 ]] || exit 1
+          fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit --only -m 'Update public project links' -- "${files[@]}"
