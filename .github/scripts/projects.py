@@ -316,7 +316,9 @@ def render(profile, org, projects, lang, read, routes=None, series=()):
         labels = [key for key in (primary, route.secondary) if key and key != destination]
         if labels:
             tags = ' · '.join(escape(sections.title(field, key, lang)) for key in labels)
-            line = line.replace("<br>", f" <em>· {tags}</em><br>", 1)
+            # Begin with short labels so a narrow line never strands a fragment
+            # of the first Chinese label or an italic separator after a long title.
+            line = f"{tags}&ensp;·&ensp;{line}"
         groups[destination].append((project, line))
 
     art = f"https://raw.githubusercontent.com/{org}/.github/main/profile/art/"
