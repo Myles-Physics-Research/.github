@@ -17,6 +17,9 @@ I study light and matter near black holes using general relativity. Which light 
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en.svg" alt="New projects">
 </picture>
 
+Quantum mechanics&ensp;·&ensp;How many independent readings of a four-level clock rule out every joint law of classical phases?<br>
+<a href="https://github.com/Myles-Physics-Research/quantum-clock-readout"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/Lean/Clock/Main.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 How late can a black hole radiate and still erase a ray delay? Sharp bounds and smooth recovery in a spherical model, with Lean 4 proofs.<br>
 <a href="https://github.com/Myles-Physics-Research/remnant-ray-memory"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/LeanAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 

@@ -17,6 +17,9 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh.svg" alt="新增项目">
 </picture>
 
+量子力学&ensp;·&ensp;Quantum clock readout<br>
+<a href="https://github.com/Myles-Physics-Research/quantum-clock-readout"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/Lean/Clock/Main.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 黑洞蒸发时，若要完全追回光信号的时差，能量释放最晚能拖到什么时候？<br>
 <a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/LeanAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
