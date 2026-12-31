@@ -1,33 +1,48 @@
-# How projects appear on this profile
+# Research directory
 
-Publish a public, non-fork repository with content in this organization. A specific name, a short description or a clear README heading helps the directory place it. No registration, category choice, artwork or API key is required.
+Publish a public repository with a default-branch commit in this organization. The next successful [directory sync](https://github.com/Myles-Physics-Research/.github/actions/workflows/projects.yml) includes it. No registration, extra file, illustration or paid service is required. The schedule requests a run at minute 17 of every hour. GitHub can queue runs. For a release that should appear immediately, run **Sync public projects** from Actions.
 
-[Sync public projects](https://github.com/Myles-Physics-Research/.github/actions/workflows/projects.yml) is scheduled for minute 17 of every hour. You can also run it from Actions. GitHub may queue a run or cache a page. GitHub can [disable the schedule](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) after 60 days of inactivity in this profile repository. Select **Enable workflow** in Actions if needed.
+## How the directory works
 
-[Directory inventory](../project-inventory.json) checks both languages against the public repository list and validates local images, including small-screen variants. The first successful sync on or after the 28-day review date refreshes the report in place. A missed run can catch up later. This is independent of the hourly check for new projects.
-
-## Where to find a new project
-
-- A clear match goes below the hand-picked entries in its section. The directory can add a second topic beside the title. Each repository appears once per language.
-- A new area starts under **New projects**. At three matching public repositories it can get a separate heading. For an unfamiliar subject, three repositories must share a distinctive compound topic or name prefix, also present in each repository’s English or Chinese README heading or in its description. Ambiguous matches stay under **New projects**.
-- Sections show recent additions first by creation date and fold older entries by year. Pushing another commit does not move a repository up. If a new area drops below three members, its remaining projects return to **New projects**.
-
-A short question or heading in `README.zh.md` can give the entry a Chinese title. An unambiguous relative PDF or Lean link in the relevant README becomes a shortcut after the file is verified. The personal atlas can also use these links on `main`.
-
-## Art and curation
-
-`vocabulary.py` defines the bilingual headings. `plates.py` draws a small static SVG for each language and width, checking the approved drawing and the space available for lettering. An unfamiliar topic keeps its English label in both languages and uses a neutral illustration. A rejected drawing leaves all projects accessible under the shared heading. Only generated illustrations go in `profile/art/auto/`.
-
-To feature an entry permanently, link its repository outside the `projects:auto` markers in both [English](../../profile/README.md) and [Chinese](../../profile/README.zh.md). Preserve the paired markers. Only text inside them is regenerated. Check the profiles offline using `python3 -B -m unittest discover -s .github/scripts -p 'test_*.py'`.
+- One public inventory feeds both languages. Forks, empty repositories, disabled repositories and the profile repository are excluded. A repository appears once, even when it has several topics.
+- Only occupied areas are shown. An established area appears with its first entry. Up to three entries remain visible. In larger areas the first two are visible and the rest are available under a single disclosure.
+- Each new project uses its title, name, GitHub topics and description. Newly discovered projects appear first in order of creation. A later push can update links without moving an entry. Wording and order for reviewed projects are kept in [selection.py](selection.py) by repository ID, so renames retain their placement.
+- In a tie the project stays visible under **Independent studies**. A new subject can get a separate heading when five repositories share an unambiguous, independently supported compound name. A shared software or proof tool does not qualify.
+- To correct a new project's placement, optionally add one GitHub topic from the table below. Reviewed entries have editorial priority. A change to their classification can be made in [selection.py](selection.py).
+- When a paper or Lean entry point is clearly identified in a README, the generator checks the file before linking. Ambiguous links are omitted. A link to a Lean file describes an entry point. The repository documents proof coverage.
+- [area_art.py](area_art.py) reuses reviewed drawings. Generated illustrations are static, with four sizes and two languages. If a drawing fails, the section is still published with a text heading.
 
 ## 新项目如何收录
 
-在本组织发布有内容的公开、非派生仓库即可。目录会参考仓库名、主题标签、简介和中英文 README 的开头。标题清楚就好，不需要填表或做图。中英文共用一份分组结果，项目只在主栏目出现一次。
+在本组织发布有内容的公开仓库后，下一次成功同步会同时更新中英文目录。无需填写分类表、制作插图或配置付费服务。同步计划在每小时第 17 分钟触发，实际执行可能延后。正式发布时可从 Actions 手动运行 **Sync public projects**。
 
-已有方向的新项目接在精选条目后面。新方向先放在「新增项目」，同一方向满三个仓库后再单独成栏。词表之外的方向要有共同的英文复合标签或仓库名前缀，该英文词组还要完整出现在每个项目的中文或英文 README 标题或仓库简介中。系统沿用这个英文名称，配一幅抽象图。分类不明确、标题太长或图稿校验未通过时，项目仍留在「新增项目」。如果独立栏目的项目减少到三个以下，剩余项目也会回到这里。
+- 同一仓库只列一次。已有大类从第一项起显示，空类不显示。超过三项时，先展示两项，其余可以展开。
+- 程序参考双语标题、仓库名、GitHub Topics 和简介。新项目按建仓日期排列，后续推送不会打乱次序。已审阅的条目按仓库 ID 保留题名和归类，改名时链接跟随更新。
+- 暂时难以判断的项目会保留原题，列入「独立课题」。若五个仓库有同一个明确的复合主题，且各自的标题或简介能佐证它，就可单独成栏。
+- 新项目需要纠正分类时，可选用下表中的一个 GitHub 标签。已审阅的条目由 [selection.py](selection.py) 管理。仓库的归属、网址与置顶均独立于此目录。
+- 插图使用已有设计。缺图时保留文字标题和全部链接。项目说明里记录了 Lean 实际核验的范围。
 
-目录按仓库创建时间排序，较早的条目按年份折叠。工作流计划在每小时第 17 分钟检查一次，也可以在 Actions 中运行 **Sync public projects**。更新代码不改变这个顺序。
+## Areas · 大类
 
-[目录盘点](../project-inventory.json)每隔 28 天核对公开仓库与双语目录，检查引用的本地插图及各尺寸版本。到期后由下一次成功的同步覆盖这份报告。新项目仍按小时检查，无需等到盘点日。
+| English | 中文 | Optional GitHub topic |
+| --- | --- | --- |
+| Cosmology | 宇宙学 | `area-cosmology` |
+| Gravitation | 引力与黑洞 | `area-gravity` |
+| Quantum mechanics | 量子力学 | `area-quantum-mechanics` |
+| Classical mechanics | 经典力学 | `area-mechanics` |
+| Optics | 光学 | `area-optics` |
+| EM fields | 电磁学 | `area-electromagnetism` |
+| Statistical physics | 统计物理 | `area-statistical-physics` |
+| Condensed matter | 凝聚态物理 | `area-condensed-matter` |
+| Particle physics | 粒子物理 | `area-particle-physics` |
+| Nuclear physics | 核物理 | `area-nuclear-physics` |
+| Astrophysics | 天体物理 | `area-astrophysics` |
+| Fluid dynamics | 流体力学 | `area-fluid-dynamics` |
+| Plasma physics | 等离子体物理 | `area-plasma-physics` |
+| Quantum information | 量子信息 | `area-quantum-information` |
 
-中文标题可以来自 `README.zh.md` 开头的问题或标题。README 中的 PDF、Lean 相对链接在同类唯一且文件可访问时才会生成快捷入口。要长期保留手选条目，把仓库链接放在两份主页的自动标记区外即可。请保留所有成对的标记。
+## Maintenance · 维护
+
+Keep the directory marker and the single pair of project markers intact in both profile files. The generator owns the block between them. The masthead, introduction and footer stay outside the block. Run `python3 -B -m unittest discover -s .github/scripts -p 'test_*.py'` and `python3 -B .github/scripts/plates.py` before release. The [inventory](../project-inventory.json) separately audits image references and coverage every 28 days. GitHub may [disable scheduled workflows after prolonged inactivity](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows). The directory remains readable if a sync is delayed.
+
+保留两种语言的目录标记和唯一一对自动区块标记。简介、横幅和页尾放在区块外。同步时先核对公开仓库清单，再核对双语项目顺序和数量。每 28 天另行[盘点](../project-inventory.json)一次图片和收录情况。

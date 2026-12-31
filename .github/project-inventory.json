@@ -1,27 +1,27 @@
 {
-  "checked_on": "2026-12-30",
-  "distinct_svg_files": 27,
-  "eligible_public_projects": 2,
+  "checked_on": "2026-12-31",
+  "distinct_svg_files": 35,
+  "eligible_public_projects": 8,
   "invalid_or_missing_images": [],
   "language_mismatches": 0,
-  "next_review_from": "2027-01-27",
+  "next_review_from": "2027-01-28",
   "owner": "Myles-Physics-Research",
   "profiles": {
     "en": {
-      "automatically_listed": 0,
+      "automatically_listed": 8,
       "links_outside_current_listing": 0,
-      "listed_projects": 2,
+      "listed_projects": 8,
       "missing_public_projects": [],
-      "referenced_svg_files": 15,
-      "sha256": "2b749766c8a2b01d3305cc7c293f7aea9f8c07743d32583c266e587089d67066"
+      "referenced_svg_files": 19,
+      "sha256": "3e1adce328f177aed377bdc6ca2fb799305087ddfd8ce77e2a0d06bc691f8389"
     },
     "zh": {
-      "automatically_listed": 0,
+      "automatically_listed": 8,
       "links_outside_current_listing": 0,
-      "listed_projects": 2,
+      "listed_projects": 8,
       "missing_public_projects": [],
-      "referenced_svg_files": 15,
-      "sha256": "0f67520284915a30b4871746b7b435f93d4dca0a0e9abe4a74ab8e5ba7828a8d"
+      "referenced_svg_files": 19,
+      "sha256": "32b9303b359bb1420386e938c06ba524f6b0cf8c94c4ebcb8985293fe9a0552c"
     }
   },
   "status": "ok",

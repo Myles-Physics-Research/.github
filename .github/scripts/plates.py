@@ -121,9 +121,9 @@ def lettering(title, words, size, width, height, chinese):
     return ''.join(body), used + 1
 
 
-def compose(field, key, lang, suffix, shape, words):
+def compose(field, key, lang, suffix, shape, words, display_title=None):
     width, height, en, zh = SIZES[suffix]
-    title = sections.title(field, key, lang)
+    title = display_title or sections.title(field, key, lang)
     chinese = lang == "zh" and not title.isascii()
     caption, right = lettering(title, words, zh if chinese else en, width, height, chinese)
     scale = min((width-right-10)/300, (height-3)/96)

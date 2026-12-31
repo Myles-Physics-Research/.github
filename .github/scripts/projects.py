@@ -376,6 +376,13 @@ def sync(org, folder, get=get_json, read=raw_file):
             raise ValueError("Expected regular profile files")
         text = path.read_bytes().decode("utf-8")
         documents[path] = (text, lang, parse(text, org))
+    import sys
+    import area_directory
+    if any(area_directory.MARKER in text for text, _, _ in documents.values()):
+        return area_directory.update(sys.modules[__name__], org, folder, documents, get, read)
+    if folder == PROFILE:
+        raise ValueError("Expected the organization directory marker")
+    # Compatibility with historical templates used in offline migration checks.
     known = set.intersection(*(item.covered for _, _, item in documents.values()))
     projects = public_projects(org, known, get)
     read = cache(read)
