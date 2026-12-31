@@ -5,6 +5,21 @@
 I study light and matter near black holes using general relativity. Which light rays reach a distant observer? How close can an object orbit a black hole before its orbit becomes unstable?
 
 <!-- projects:auto:start -->
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en.svg" alt="New projects">
+</picture>
+
+Cosmology&ensp;·&ensp;Sharp time and redshift bounds in Milne cosmology, with a partial Lean 4 verification and reproducible signal experiments.<br>
+<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:end -->
 
 <picture>

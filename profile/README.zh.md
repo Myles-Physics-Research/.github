@@ -5,6 +5,21 @@
 我用广义相对论研究黑洞附近的光和物质。哪些光线能到达远方？一个物体离黑洞多近，还能稳定地绕着它转？
 
 <!-- projects:auto:start -->
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh.svg" alt="新增项目">
+</picture>
+
+宇宙学&ensp;·&ensp;Milne signal dimension<br>
+<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:end -->
 
 <picture>
