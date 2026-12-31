@@ -20,19 +20,8 @@
 黑洞蒸发时，若要完全追回光信号的时差，能量释放最晚能拖到什么时候？<br>
 <a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/LeanAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-宇宙学&ensp;·&ensp;Cmb matched circles<br>
-<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
-
 Bounce spectrum depth<br>
 <a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
-
-<details>
-<summary>2026 年 · 1 个项目</summary>
-
-宇宙学&ensp;·&ensp;Milne signal dimension<br>
-<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-</details>
 
 <!-- projects:auto:end -->
 
@@ -71,6 +60,27 @@ Bounce spectrum depth<br>
 <!-- projects:auto:orbits:end -->
 
 <!-- projects:auto:series:start -->
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-m.svg">
+  <source media="(max-width: 749px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-tab.svg#night">
+  <source media="(max-width: 749px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh.svg" alt="宇宙学">
+</picture>
+
+循环宇宙在无限次循环的过去边缘还能接续吗？<br>
+<a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/Cyclic/Classification.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+Cmb matched circles<br>
+<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
+
+Milne signal dimension<br>
+<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:series:end -->
 
 > 我和 AI 助手一起做这些项目。Lean 链接指向证明文件，各项目的说明里写明了哪些结论经过核验。

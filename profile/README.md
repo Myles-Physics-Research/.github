@@ -20,19 +20,8 @@ I study light and matter near black holes using general relativity. Which light 
 How late can a black hole radiate and still erase a ray delay? Sharp bounds and smooth recovery in a spherical model, with Lean 4 proofs.<br>
 <a href="https://github.com/Myles-Physics-Research/remnant-ray-memory"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/LeanAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
-Cosmology&ensp;·&ensp;When do matched circles distinguish third-turn and sixth-turn flat universes? Sharp follow-up bounds and Lean 4 proofs.<br>
-<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
-
 Smooth cosmological bounces with identical graviton counts and different minima, with Lean 4 proofs and phase recovery bounds.<br>
 <a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
-
-<details>
-<summary>2026 · 1 project</summary>
-
-Cosmology&ensp;·&ensp;Sharp time and redshift bounds in Milne cosmology, with a partial Lean 4 verification and reproducible signal experiments.<br>
-<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
-
-</details>
 
 <!-- projects:auto:end -->
 
@@ -71,6 +60,27 @@ How does the pressure of matter around a static, spherical black hole limit the 
 <!-- projects:auto:orbits:end -->
 
 <!-- projects:auto:series:start -->
+
+<picture>
+  <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-xs.svg#night">
+  <source media="(max-width: 368px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-xs.svg">
+  <source media="(max-width: 512px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-m.svg#night">
+  <source media="(max-width: 512px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-m.svg">
+  <source media="(max-width: 979px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-tab.svg#night">
+  <source media="(max-width: 979px)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-tab.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en.svg#night">
+  <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en.svg" alt="Cosmology">
+</picture>
+
+Can a cyclic flat universe be continued through its infinite past? Continuous Lorentzian extensions and a Lean 4 proof.<br>
+<a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/Cyclic/Classification.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
+When do matched circles distinguish third-turn and sixth-turn flat universes? Sharp follow-up bounds and Lean 4 proofs.<br>
+<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
+
+Sharp time and redshift bounds in Milne cosmology, with a partial Lean 4 verification and reproducible signal experiments.<br>
+<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+
 <!-- projects:auto:series:end -->
 
 > I work on these projects with AI assistants. Each Lean link opens a proof file. The project notes explain which results Lean has checked.
