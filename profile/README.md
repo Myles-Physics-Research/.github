@@ -17,6 +17,9 @@ I study light and matter near black holes using general relativity. Which light 
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en.svg" alt="New projects">
 </picture>
 
+Smooth cosmological bounces with identical graviton counts and different minima, with Lean 4 proofs and phase recovery bounds.<br>
+<a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
+
 Cosmology&ensp;·&ensp;Sharp time and redshift bounds in Milne cosmology, with a partial Lean 4 verification and reproducible signal experiments.<br>
 <a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
