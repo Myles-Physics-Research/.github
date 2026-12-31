@@ -17,6 +17,9 @@ I study light and matter near black holes using general relativity. Which light 
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-en.svg" alt="New projects">
 </picture>
 
+Cosmology&ensp;·&ensp;When do matched circles distinguish third-turn and sixth-turn flat universes? Sharp follow-up bounds and Lean 4 proofs.<br>
+<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
+
 Smooth cosmological bounces with identical graviton counts and different minima, with Lean 4 proofs and phase recovery bounds.<br>
 <a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
 

@@ -17,6 +17,9 @@
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/new-zh.svg" alt="新增项目">
 </picture>
 
+宇宙学&ensp;·&ensp;Cmb matched circles<br>
+<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
+
 Bounce spectrum depth<br>
 <a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a>
 
