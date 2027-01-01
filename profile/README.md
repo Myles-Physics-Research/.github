@@ -7,7 +7,7 @@ How much can we infer from a signal? I ask what the shadow of a black hole, patt
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:c7550e7b6b35845782148d6440db0179:876c76f53dfd778b943788924ac6adbe -->
+<!-- directory:317989db184f567b934f3760b06724a0:e46212b436cbf9c53134989013cea54f -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-xs.svg#night">
@@ -67,6 +67,9 @@ How does the pressure of matter around a static, spherical black hole limit the 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/quantum-mechanics-en.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/quantum-mechanics-en.svg" alt="Quantum mechanics">
 </picture>
+
+How much of a coherent beam returns from a shrinking gravitational core? A uniform scattering law and reconstruction from the outgoing angles.<br>
+<a href="https://github.com/Myles-Physics-Research/soft-core-scattering"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/soft-core-scattering/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/soft-core-scattering/blob/main/lean/SoftCore.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 Can a quantum clock alone rule out classical phase noise?<br>
 <a href="https://github.com/Myles-Physics-Research/quantum-clock-readout"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-en.svg" height="34" alt="Project"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/Lean/Clock/Main.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>

@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:c7550e7b6b35845782148d6440db0179:a8850f0d7e9495618d4d32b09bcde9ca -->
+<!-- directory:317989db184f567b934f3760b06724a0:f191a3df6406ccfa283d6d40dd73ee3f -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-xs.svg#night">
@@ -67,6 +67,9 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/quantum-mechanics-zh.svg#night">
   <img width="100%" src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/quantum-mechanics-zh.svg" alt="量子力学">
 </picture>
+
+How much of a head-on beam returns from a shrinking gravitational core?<br>
+<a href="https://github.com/Myles-Physics-Research/soft-core-scattering"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/soft-core-scattering/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/soft-core-scattering/blob/main/lean/SoftCore.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 只看量子钟的读数，能排除经典相位噪声吗？<br>
 <a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/Lean/Clock/Main.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
