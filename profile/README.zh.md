@@ -7,7 +7,7 @@
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:085d977e1fe598b960764a438d8cca1d:f47889cac14bd8d50500fc5d9b6cbd74 -->
+<!-- directory:c7550e7b6b35845782148d6440db0179:a8850f0d7e9495618d4d32b09bcde9ca -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-zh-xs.svg#night">
@@ -21,10 +21,10 @@
 </picture>
 
 从引力子数谱能看出宇宙反弹时的最小尺度因子吗？<br>
-<a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/lean/Bounce/Comparison.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/bounce-spectrum-depth/blob/main/lean/Bounce/Comparison.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 微波背景中的配对圆何时能区分两种宇宙拓扑？<br>
-<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/CMB.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/cmb-matched-circles/blob/main/CMB.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <details>
 <summary>展开其余 2 项</summary>
@@ -33,7 +33,7 @@
 <a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/cyclic-flrw-past/blob/main/Cyclic/Classification.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 从信号到达的时间，能推断米尔恩宇宙有几个空间维度吗？<br>
-<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/paper/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/milne-signal-dimension/blob/main/lean/Milne/Statement.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 </details>
 
@@ -49,13 +49,13 @@
 </picture>
 
 旋转黑洞的阴影面积能有多大？<br>
-<a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/kerr-shadow-geometry/blob/main/lean/Kerr.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 黑洞若要消除光信号的延迟，最晚何时必须释放能量？<br>
 <a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/remnant-ray-memory/blob/main/LeanAcceptance.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 对于静态球对称黑洞，周围物质的压力怎样限制最内稳定圆轨道的半径？<br>
-<a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/proof/Boundary.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/isco-pressure-bounds/blob/main/proof/Boundary.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/quantum-mechanics-zh-xs.svg#night">
@@ -69,7 +69,7 @@
 </picture>
 
 只看量子钟的读数，能排除经典相位噪声吗？<br>
-<a href="https://github.com/Myles-Physics-Research/quantum-clock-readout"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/Lean/Clock/Main.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
+<a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/open-zh.svg" height="34" alt="项目"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/manuscript/paper.pdf"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/pdf.svg" height="34" alt="PDF"></a><a href="https://github.com/Myles-Physics-Research/quantum-clock-readout/blob/main/Lean/Clock/Main.lean"><img src="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/lean.svg" height="34" alt="Lean"></a>
 
 <!-- projects:auto:end -->
 

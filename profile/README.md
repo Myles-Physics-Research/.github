@@ -7,7 +7,7 @@ How much can we infer from a signal? I ask what the shadow of a black hole, patt
 <!-- directory:areas -->
 
 <!-- projects:auto:start -->
-<!-- directory:085d977e1fe598b960764a438d8cca1d:876c76f53dfd778b943788924ac6adbe -->
+<!-- directory:c7550e7b6b35845782148d6440db0179:876c76f53dfd778b943788924ac6adbe -->
 
 <picture>
   <source media="(max-width: 368px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myles-Physics-Research/.github/main/profile/art/auto/cosmology-en-xs.svg#night">
